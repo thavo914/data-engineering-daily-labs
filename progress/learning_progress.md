@@ -3,6 +3,7 @@
 > **Nguyên tắc cốt lõi:** Tiến độ tính theo **số buổi học thực tế (Active Study Days)**, **không** tính theo ngày lịch.
 > - Ngày nào **không học** → **không tăng `Current Day`**, giữ nguyên vị trí hiện tại.
 > - Chỉ tăng `Current Day` sang bài tiếp theo khi bạn đã hoàn thành bài hiện tại (implement `starter/`, pass `pytest`, và nắm được ý chính).
+> - **Đồng bộ với `spaced_repetition_log.md`:** Dùng `learning_progress.md` làm nơi cập nhật duy nhất trong tuần (Day 01–05) để tránh lệch dữ liệu; đến **Day 06** mới tổng hợp ngày hoàn thành & độ khó sang [`progress/spaced_repetition_log.md`](spaced_repetition_log.md).
 
 ---
 
@@ -21,14 +22,14 @@
 
 ## 📋 Danh sách bài học — Phase 1 · Week 01
 
-| Day | Topic | Status | Started Date | Completed Date | Notes |
-| :---: | :--- | :---: | :---: | :---: | :--- |
-| **Day 01** | Dataclass Config Registry | 🔄 Restart | — | — | Đã từng xem qua nhưng lâu chưa ôn → làm lại từ đầu |
-| **Day 02** | Closures & Batch Factory | ⬜ Todo | — | — | — |
-| **Day 03** | OCC Retry & Backoff | ⬜ Todo | — | — | — |
-| **Day 04** | Daemon Watchdog & Threading | ⬜ Todo | — | — | — |
-| **Day 05** | Incident Lab: Blind Subprocess Timeout | ⬜ Todo | — | — | — |
-| **Day 06** | Week 1 Spaced Repetition | ⬜ Todo | — | — | Ôn tập + ghi vào `spaced_repetition_log.md` |
+| Day | Topic | Lab Path | Status | Started Date | Completed Date | Notes |
+| :---: | :--- | :--- | :---: | :---: | :---: | :--- |
+| **Day 01** | Dataclass Config Registry | `curriculum/phase-1-python-and-pyspark/week-01-python-for-de/day-01-dataclass-config-registry` | 🔄 Restart | — | — | Đã từng xem qua nhưng lâu chưa ôn → làm lại từ đầu |
+| **Day 02** | Closures & Batch Factory | `curriculum/phase-1-python-and-pyspark/week-01-python-for-de/day-02-closures-and-batch-factory` | ⬜ Todo | — | — | — |
+| **Day 03** | OCC Retry & Backoff | `curriculum/phase-1-python-and-pyspark/week-01-python-for-de/day-03-retry-and-occ-backoff` | ⬜ Todo | — | — | — |
+| **Day 04** | Daemon Watchdog & Threading | `curriculum/phase-1-python-and-pyspark/week-01-python-for-de/day-04-daemon-watchdog-and-threading` | ⬜ Todo | — | — | — |
+| **Day 05** | Incident Lab: Blind Subprocess Timeout | `curriculum/phase-1-python-and-pyspark/week-01-python-for-de/day-05-incident-triage-log-stream-and-timeout` | ⬜ Todo | — | — | — |
+| **Day 06** | Week 1 Spaced Repetition | `curriculum/phase-1-python-and-pyspark/week-01-python-for-de/day-06-spaced-repetition-and-review` | ⬜ Todo | — | — | Ôn tập + tổng hợp sang `spaced_repetition_log.md` |
 
 > **Quy ước Status:** `⬜ Todo` · `🔄 Restart` · `⏳ In Progress` · `✅ Done`
 

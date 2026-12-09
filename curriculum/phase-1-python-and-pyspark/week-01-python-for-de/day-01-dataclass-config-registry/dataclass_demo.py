@@ -18,7 +18,7 @@ class TableManual:
 
     def __repr__(self) -> str:
         return f"TableManual(name={self.name!r}, tier={self.tier!r})"
-        
+
     def __eq__(self, other: object) -> bool:
         if not isinstance(other, TableManual):
             return NotImplemented

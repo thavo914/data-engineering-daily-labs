@@ -16,3 +16,11 @@ Whenever the user asks about a concept, Python/PySpark syntax, error, or design 
 3. **Spaced Repetition Quizzing**:
    - When the user asks to review or quiz (e.g., *"quiz me"*, *"ôn tập"*), or when starting a scheduled review day, pull questions from the relevant `qa_spaced_repetition.md` files (and check `progress/spaced_repetition_log.md`) without revealing answers upfront.
    - After the user answers, evaluate their understanding and update the corresponding review checkbox (`☑`) and `Confidence (1–5)` in `qa_spaced_repetition.md`.
+
+## ✅ Lab Completion & Pre-Push Verification
+
+Before wrapping up a daily lab or committing/pushing changes, run:
+
+1. `ruff check --fix .` (auto-fix formatting/lint issues like `W292`/`W293` and verify zero remaining lint errors with `ruff check .`).
+2. `pytest <current-day-dir>/tests -v` (confirm all lab tests pass).
+

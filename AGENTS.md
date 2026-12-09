@@ -21,6 +21,6 @@ Whenever the user asks about a concept, Python/PySpark syntax, error, or design 
 
 Before wrapping up a daily lab or committing/pushing changes, run:
 
-1. `ruff check --fix .` (auto-fix formatting/lint issues like `W292`/`W293` and verify zero remaining lint errors with `ruff check .`).
+1. `ruff check --fix .` and `ruff format .` (then verify with `ruff check .` and `ruff format --check .` so both lint and formatting pass CI).
 2. `pytest <current-day-dir>/tests -v` (confirm all lab tests pass).
 

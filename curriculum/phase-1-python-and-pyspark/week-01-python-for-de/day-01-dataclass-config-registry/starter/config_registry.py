@@ -66,7 +66,7 @@ def load_table_registry(
     default_topic_prefix = raw.get("topic_prefix", "")
     tables = raw.get("tables", [])
     # config = [TableConfig(**table, topic_prefix=default_topic_prefix) for table in tables]
-    configs: List[TableConfig] =[]
+    configs: List[TableConfig] = []
     for table in tables:
         if not table.get("enabled", True):
             continue

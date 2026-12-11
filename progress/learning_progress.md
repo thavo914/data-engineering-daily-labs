@@ -11,12 +11,12 @@
 
 | Thuộc tính | Giá trị |
 | :--- | :--- |
-| **Current Day** | `Day 01` — Dataclass Config Registry |
+| **Current Day** | `Day 03` — OCC Retry & Backoff |
 | **Week / Phase** | Phase 1 · Week 01 (`week-01-python-for-de`) |
-| **Active Study Days** | `0` (Dự kiến bắt đầu lại từ `2026-12-07`) |
-| **Planned Start Date** | `2026-12-07` (Thứ 2 tuần sau) |
-| **Last Studied Date** | `—` |
-| **Status** | 📅 Scheduled to restart Day 01 on `2026-12-07` |
+| **Active Study Days** | `4` |
+| **Planned Start Date** | `2026-12-07` |
+| **Last Studied Date** | `2026-12-11` |
+| **Status** | ⏳ Ready for Day 03 |
 
 ---
 
@@ -24,8 +24,8 @@
 
 | Day | Topic | Lab Path | Status | Started Date | Completed Date | Notes |
 | :---: | :--- | :--- | :---: | :---: | :---: | :--- |
-| **Day 01** | Dataclass Config Registry | `curriculum/phase-1-python-and-pyspark/week-01-python-for-de/day-01-dataclass-config-registry` | 🔄 Restart | — | — | Đã từng xem qua nhưng lâu chưa ôn → làm lại từ đầu |
-| **Day 02** | Closures & Batch Factory | `curriculum/phase-1-python-and-pyspark/week-01-python-for-de/day-02-closures-and-batch-factory` | ⬜ Todo | — | — | — |
+| **Day 01** | Dataclass Config Registry | `curriculum/phase-1-python-and-pyspark/week-01-python-for-de/day-01-dataclass-config-registry` | ✅ Done | `2026-12-08` | `2026-12-09` | Pass 4/4 pytest, `ruff` OK, hoàn thành Active Recall & `qa_spaced_repetition.md` |
+| **Day 02** | Closures & Batch Factory | `curriculum/phase-1-python-and-pyspark/week-01-python-for-de/day-02-closures-and-batch-factory` | ✅ Done | `2026-12-10` | `2026-12-11` | Pass 3/3 pytest, `ruff` OK, hoàn thành Active Recall & `qa_spaced_repetition.md` |
 | **Day 03** | OCC Retry & Backoff | `curriculum/phase-1-python-and-pyspark/week-01-python-for-de/day-03-retry-and-occ-backoff` | ⬜ Todo | — | — | — |
 | **Day 04** | Daemon Watchdog & Threading | `curriculum/phase-1-python-and-pyspark/week-01-python-for-de/day-04-daemon-watchdog-and-threading` | ⬜ Todo | — | — | — |
 | **Day 05** | Incident Lab: Blind Subprocess Timeout | `curriculum/phase-1-python-and-pyspark/week-01-python-for-de/day-05-incident-triage-log-stream-and-timeout` | ⬜ Todo | — | — | — |
@@ -42,3 +42,7 @@ Mỗi hôm có học, thêm 1 dòng vào bảng dưới đây. Ngày nghỉ **kh
 | Date | Day | Duration | Outcome | Notes / Blockers |
 | :--- | :---: | :---: | :--- | :--- |
 | `2026-12-05` | Day 01 | — | Reset & Lên lịch | Reset progress, đặt lịch bắt đầu lại từ thứ 2 `2026-12-07` |
+| `2026-12-08` | Day 01 | — | Bắt đầu lại | Review bối cảnh Production & starter `config_registry.py` |
+| `2026-12-09` | Day 01 | — | ✅ Done (4/4 pytest) | Hoàn thiện `TableConfig` & `load_table_registry`, pass `ruff` + Active Recall |
+| `2026-12-10` | Day 02 | — | Học khái niệm | `Protocol`, `Callable`, Closure & `try/finally` trong `batch_factory.py` |
+| `2026-12-11` | Day 02 | — | ✅ Done (3/3 pytest) | Hoàn thiện `process_batch`, pass `ruff` + Active Recall (`nonlocal`, `.pop`, `.setdefault()`) |

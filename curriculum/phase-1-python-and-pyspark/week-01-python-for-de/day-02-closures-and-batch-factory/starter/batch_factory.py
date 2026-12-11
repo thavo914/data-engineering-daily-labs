@@ -18,7 +18,6 @@ def create_batch_processor(
     _handle_cache: dict[str, Any] = {}
 
     def process_batch(batch_df: MicroBatch, batch_id: int) -> None:
-        _ = (_handle_cache, table_name, open_table_fn, write_fn, batch_df, batch_id)
         # TODO:
         # 1. Call persisted = batch_df.persist()
         # 2. Wrap logic in try ... except ... finally: persisted.unpersist()
@@ -26,6 +25,17 @@ def create_batch_processor(
         # 4. Lazily populate and reuse _handle_cache[table_name] via open_table_fn(table_name)
         # 5. Call write_fn(handle, persisted, batch_id)
         # 6. On any exception during write_fn, evict table_name from _handle_cache and re-raise
-        raise NotImplementedError("Implement process_batch closure")
+        persisted = batch_df.persist()
+        try:
+            if persisted.is_empty():
+                return
+            if table_name not in _handle_cache:
+                _handle_cache[table_name] = open_table_fn(table_name)
+            write_fn(_handle_cache[table_name], persisted, batch_id)
+        except Exception:
+            _handle_cache.pop(table_name, None)
+            raise
+        finally:
+            persisted.unpersist()
 
     return process_batch

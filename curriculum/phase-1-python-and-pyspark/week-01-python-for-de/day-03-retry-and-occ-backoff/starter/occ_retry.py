@@ -16,7 +16,8 @@ CONCURRENCY_KEYWORDS = (
 def is_concurrency_error(exc: Exception) -> bool:
     """Return True if the exception represents a retryable OCC conflict."""
     # TODO: Check if any keyword in CONCURRENCY_KEYWORDS appears in str(exc)
-    raise NotImplementedError("Implement is_concurrency_error")
+    message = str(exc)
+    return any(keyword in message for keyword in CONCURRENCY_KEYWORDS)
 
 
 def execute_with_occ_retry(
@@ -34,4 +35,16 @@ def execute_with_occ_retry(
     #       sleep_fn(base_backoff_sec * attempt)
     #       if on_retry_reload is not None: on_retry_reload()
     #    else: raise
-    raise NotImplementedError("Implement execute_with_occ_retry")
+    if max_attempts < 1:
+        raise ValueError("max_attempts must be at least 1")
+    for attempt in range(1, max_attempts + 1):
+        try:
+            return operation_fn()
+        except Exception as exc:
+            if is_concurrency_error(exc) and attempt < max_attempts:
+                sleep_fn(base_backoff_sec * attempt)
+                if on_retry_reload is not None:
+                    on_retry_reload()
+            else:
+                raise exc
+    raise RuntimeError("Should not reach here")

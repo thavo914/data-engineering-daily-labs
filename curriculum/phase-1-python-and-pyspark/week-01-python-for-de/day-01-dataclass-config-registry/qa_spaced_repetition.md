@@ -13,8 +13,8 @@ File này ghi lại các khái niệm bạn đã hỏi trong quá trình làm b�
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | 1. Fail-Fast Validation | ☐ | ☐ | ☐ | ☐ | 4 |
 | 2. `@dataclass` vs `dict` & Boilerplate | ☐ | ☐ | ☐ | ☐ | 5 |
-| 3. Derived `@property` | ☐ | ☐ | ☐ | ☐ | 4 |
-| 4. Hook & cơ chế `__post_init__` trong `dataclasses.py` | ☐ | ☐ | ☐ | ☐ | 3 |
+| 3. Derived `@property` | ☐ | ☑ | ☐ | ☐ | 4 |
+| 4. Hook & cơ chế `__post_init__` trong `dataclasses.py` | ☐ | ☑ | ☐ | ☐ | 2 |
 | 5. Built-in `hasattr(cls, name)` | ☐ | ☐ | ☐ | ☐ | 3 |
 | 6. `NotImplementedError` & Unreachable Code | ☐ | ☐ | ☐ | ☐ | — |
 | 7. `Optional[T]` & Function Signature Type Hints | ☐ | ☐ | ☐ | ☐ | — |

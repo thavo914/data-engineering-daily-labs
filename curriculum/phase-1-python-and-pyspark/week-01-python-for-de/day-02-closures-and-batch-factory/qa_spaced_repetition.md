@@ -13,17 +13,17 @@ File này ghi lại các khái niệm bạn đã hỏi trong quá trình làm b�
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | 1. `Callable[[Args...], Return]` & Higher-Order Function | ☐ | ☐ | ☐ | ☐ | — |
 | 2. `typing.Protocol` (Structural Subtyping / Duck Typing) | ☐ | ☐ | ☐ | ☐ | 4 |
-| 3. Closure & Mutable Enclosing State (`_handle_cache`) | ☐ | ☐ | ☐ | ☐ | 4 |
+| 3. Closure & Mutable Enclosing State (`_handle_cache`) | ☐ | ☑ | ☐ | ☐ | 2 |
 | 4. `try / except / finally` Resource Hygiene & Bare `raise` | ☐ | ☐ | ☐ | ☐ | 4 |
 | 5. Duck Typing vs. Structural vs. Nominal Subtyping | ☐ | ☐ | ☐ | ☐ | — |
 | 6. IDE & Static Type Checker (`mypy` / `pyright`) | ☐ | ☐ | ☐ | ☐ | — |
 | 7. `@runtime_checkable` & Heavy-Import Decoupling (`Protocol`) | ☐ | ☐ | ☐ | ☐ | — |
 | 8. Closure vs. Inheritance (`class` / `is-a`) | ☐ | ☐ | ☐ | ☐ | — |
 | 9. API: Web API vs. Library/Function API | ☐ | ☐ | ☐ | ☐ | — |
-| 10. Từ khóa `nonlocal` (vs `local` & `global`) | ☐ | ☐ | ☐ | ☐ | 4 |
+| 10. Từ khóa `nonlocal` (vs `local` & `global`) | ☐ | ☑ | ☐ | ☐ | 2 |
 | 11. Leading Underscore `_name` vs. Standalone `_` | ☐ | ☐ | ☐ | ☐ | — |
 | 12. `dict.pop(key, None)` (Safe Eviction) | ☐ | ☐ | ☐ | ☐ | 5 |
-| 13. Lazy Cache (`if k not in cache:` vs `.setdefault()` Trap) | ☐ | ☐ | ☐ | ☐ | 1 |
+| 13. Lazy Cache (`if k not in cache:` vs `.setdefault()` Trap) | ☐ | ☑ | ☐ | ☐ | 1 |
 | 14. Bare `raise` vs `raise e` | ☐ | ☐ | ☐ | ☐ | 4 |
 
 ---
